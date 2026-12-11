@@ -1,0 +1,9 @@
+id,learner_l1,error_sentence,correct_sentence,error_type
+1,Chinese,나는 학교를 갑니다,나는 학교에 갑니다,조사
+2,Chinese,내일 영화를 봤어요,내일 영화를 볼 거예요,시제
+3,Chinese,저는 어제 친구를 만났어요,저는 어제 친구를 만났어요,없음
+4,Chinese,그는 책을 읽어요,그는 책을 읽어요,없음
+5,Chinese,나는 한국어를 좋아합니다,나는 한국어를 좋아합니다,없음
+6,Chinese,어제 비가 왔습니다,어제 비가 왔습니다,없음
+7,Chinese,나는 밥을 먹었어요,나는 밥을 먹었어요,없음
+8,Chinese,저는 학교에 갑니다,저는 학교에 갑니다,없음
